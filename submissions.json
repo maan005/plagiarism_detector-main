@@ -1,0 +1,8 @@
+[
+    {
+        "student_name": "manu",
+        "student_id": "220211012",
+        "code": "# This is a sample Python script.\n\n# Press \u2303F5 to execute it or replace it with your code.\n# Press Double \u21e7 to search everywhere for classes, files, tool windows, actions, and settings.\n\n\ndef print_hi(name):\n    # Use a breakpoint in the code line below to debug your script.\n    print(f'Hi, {name}')  # Press F9 to toggle the breakpoint.\n\n\n# Press the green button in the gutter to run the script.\nif __name__ == '__main__':\n    print_hi('PyCharm')\n\n# See PyCharm help at https://www.jetbrains.com/help/pycharm/\n",
+        "feedback": ""
+    }
+]

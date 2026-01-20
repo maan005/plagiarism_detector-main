@@ -1,0 +1,42 @@
+[
+    {
+        "student_name": "Khushi",
+        "student_id": "1",
+        "filename": "1.py",
+        "plagiarism_percent": 0,
+        "match_found": "None",
+        "feedback": "I'm happy with your submission"
+    },
+    {
+        "student_name": "khushbu",
+        "student_id": "2",
+        "filename": "1.py",
+        "plagiarism_percent": 100,
+        "match_found": "Khushi",
+        "feedback": "Submit other file "
+    },
+    {
+        "student_name": "manu",
+        "student_id": "3",
+        "filename": "2.py",
+        "plagiarism_percent": 12,
+        "match_found": "Khushi",
+        "feedback": ""
+    },
+    {
+        "student_name": "xyz",
+        "student_id": "4",
+        "filename": "3.py",
+        "plagiarism_percent": 12,
+        "match_found": "Khushi",
+        "feedback": ""
+    },
+    {
+        "student_name": "rst",
+        "student_id": "5",
+        "filename": "3.py",
+        "plagiarism_percent": 100,
+        "match_found": "xyz",
+        "feedback": "submit other file"
+    }
+]
